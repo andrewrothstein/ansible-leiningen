@@ -1,4 +1,4 @@
 ---
 # vars file for ansible-leiningen
-leiningen_url: https://raw.githubusercontent.com/technomancy/leiningen/{{ leiningen_ver }}/bin/lein
+leiningen_url: https://codeberg.org/leiningen/leiningen/raw/tag/{{ leiningen_ver }}/bin/lein
 leiningen_exe: '{{ leiningen_install_dir }}/lein'
