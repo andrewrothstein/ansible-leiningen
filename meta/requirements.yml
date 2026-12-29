@@ -1,9 +1,22 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 2.2.5
 - name: andrewrothstein.temurin
-  version: 2.0.4
+  src: https://github.com/andrewrothstein/ansible-temurin.git
+  scm: git
+  version: a2ba1dc70ab80c82cfdc1bbcf9e684ab080a3e9e
+# v1.3.0
 - name: andrewrothstein.bash
-  version: v1.2.2
+  src: https://github.com/andrewrothstein/ansible-bash.git
+  scm: git
+  version: fe9a9379d21843461005e66c1cc7677ffb924b00
+# v1.3.0
 - name: andrewrothstein.openssl
-  version: v1.2.3
+  src: https://github.com/andrewrothstein/ansible-openssl.git
+  scm: git
+  version: 8a36bba8269acf583a9574a5d172883119a55ad6
+# v1.0.12
 - name: andrewrothstein.wget
-  version: v1.0.11
+  src: https://github.com/andrewrothstein/ansible-wget.git
+  scm: git
+  version: b2f7c36c8a3d871146b4789b81cfc2c1fb60a892
